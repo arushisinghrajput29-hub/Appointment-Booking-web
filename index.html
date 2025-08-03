@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Appointment Booking - Arushi Singh</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e6f2ff;
+      scroll-behavior: smooth;
+    }
+    header {
+      background-color: #0099cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #0077b3;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px;
+    }
+    #home {
+      background-image: url('https://images.unsplash.com/photo-1588776814546-ec7bd55df75b?auto=format&fit=crop&w=1050&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      height: 400px;
+    }
+    #home h1 {
+      margin-top: 120px;
+      font-size: 40px;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+    #about img {
+      float: right;
+      margin-left: 20px;
+      width: 180px;
+      border-radius: 10px;
+      border: 3px solid #0077b3;
+    }
+    form input, form select, form textarea, form button {
+      display: block;
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background-color: #0077b3;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #0077b3;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Arushi's Appointment Booking Website</h1>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#book">Book Appointment</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h1>Welcome! Book Your Appointment Easily</h1>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <img src="https://via.placeholder.com/180" alt="Arushi Singh">
+  <p>
+    Hello! I'm <strong>Arushi Singh</strong>, a Computer Science Engineering student at North India Institute of Technology, AKTU.
+    I'm passionate about web development and technology. This simple website helps you book appointments easily.
+  </p>
+</section>
+
+<section id="book">
+  <h2>Book an Appointment</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <select required>
+      <option value="">Select Service</option>
+      <option value="consultation">Consultation</option>
+      <option value="counselling">Counselling</option>
+      <option value="training">Training</option>
+    </select>
+    <input type="date" required>
+    <input type="time" required>
+    <textarea placeholder="Any notes (optional)"></textarea>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: arushi.singh.rajput29@gmail.com</p>
+  <p>Phone: +91 89389 84114</p>
+  <p>Najibabad, Bijnor, Uttar Pradesh</p>
+</section>
+
+<footer>
+  &copy; 2025 Arushi Singh | All rights reserved.
+</footer>
+
+</body>
+</html>
